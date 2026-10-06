@@ -36,7 +36,7 @@ T.push(
     C_JOSE_ALBERTO,
     C_SUSANA,
     C_ESTEFANIA,
-  ]).addComentarios("Suana hasta el 6 de octubre inclusive"),
+  ]),
 );
 T.push(new Turno(C_MARTES, nTurno++, "07:30", "14:30", [C_JOAQUIN]));
 
@@ -132,13 +132,13 @@ function modificaciones_posteriores(dia) {
    Añadir nuevos coches o turnos a partir de una fecha concreta
    --- */
 
-  if (fechaEs(fecha, 13, 10, 2026)) {
+  /*if (fechaEs(fecha, 13, 10, 2026)) {
     T.push(
       new Turno(C_MARTES, nTurno++, "08:30", "13:30", [
         C_SUSANA,
       ]).addComentarios("Nuevo turno a partir del 13 de octubre."),
     );
-  }
+  }*/
 
   if (fechaEs(fecha, 9, 9, 2026)) {
     T.push(
@@ -184,8 +184,8 @@ function modificaciones_posteriores(dia) {
   /* ----
    Eliminar a un conductor de un turno en una fecha concreta
    --- */
-  if (fechaEs(fecha, 13, 10, 2026))
-    eliminarConductor(3, C_SUSANA, fecha.toDD_MMM(), 3);
+  if (fechaEs(fecha, 20, 10, 2026))
+    eliminarConductor(3, C_JOSE_ALBERTO, fecha.toDD_MMM(), 3);
   if (fechaEs(fecha, 1, 12, 2026))
     eliminarConductor(5, C_ASUN, fecha.toDD_MMM(), 1);
   if (fechaEs(fecha, 19, 11, 2026))
