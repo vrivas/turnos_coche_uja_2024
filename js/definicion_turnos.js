@@ -176,6 +176,8 @@ function modificaciones_posteriores(dia) {
     aniadirConductor(5, C_ASUN, 2, fecha.toDD_MMM(), 1);
   if (fechaEs(fecha, 1, 12, 2026))
     aniadirConductor(19, C_ASUN, 1, fecha.toDD_MMM(), 1);
+  if (fechaEs(fecha, 28, 10, 2026))
+    aniadirConductor(8, C_ASUN, 3, fecha.toDD_MMM(), 2);
   /*if (fechaEs(fecha, 21, 10, 2026))
     aniadirConductor(18, C_ALFONSO, 1, fecha.toDD_MMM(), 1);*/
   /*if (fechaEs(fecha, 28, 10, 2026))
